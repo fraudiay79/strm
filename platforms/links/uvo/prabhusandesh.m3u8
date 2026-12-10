@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:6
-#EXT-X-STREAM-INF:BANDWIDTH=2128000,CODECS="avc1.64001e,mp4a.40.2",RESOLUTION=640x360,CLOSED-CAPTIONS=NONE,FRAME-RATE=30.000
-https://live.uvotv.com/10010/dvr/hls/prabhusandesh/streams/sessions/db0d85b84f9345f8a0f2142f4d99f6c9/media/playlist-orig.m3u8/fstl=exp=1796955594~acl=%2F10010%2Fdvr%2Fhls%2Fprabhusandesh%2F%2A~hmac=3d49249ecb861f20a6043a64a6126bac427b7b32d0da11e6fa68cd4aa2afbb81/0.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=2128000,CODECS="avc1.640028,mp4a.40.2",RESOLUTION=1920x1080,CLOSED-CAPTIONS=NONE,FRAME-RATE=30.000
+https://live.uvotv.com/10010/dvr/hls/prabhusandesh/streams/sessions/1fe8394d1a20420584718b09eef1227f/media/playlist-orig.m3u8/fstl=exp=1797010833~acl=%2F10010%2Fdvr%2Fhls%2Fprabhusandesh%2F%2A~hmac=751230a991806bce3761c5ead71b264829f41fb6d0eb7c98abb5c390fde13137/0.m3u8
