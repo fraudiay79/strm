@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:6
-#EXT-X-STREAM-INF:BANDWIDTH=2128000,CODECS="avc1.640020,mp4a.40.2",RESOLUTION=1280x720,CLOSED-CAPTIONS=NONE,FRAME-RATE=50.000
-https://live.uvotv.com/hls/live/2120430/balafontv/streams/sessions/5a8cc0a2da1848cd84c476258ce21a07/media/playlist-orig.m3u8/fstl=exp=1783882662~acl=%2Fhls%2Flive%2F2120430%2Fbalafontv%2F%2A~hmac=6dd8707f230f6c984bc63c870ceeb258862f652e8cf26ea9b6871fb2c0fc77b3/0.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=2000000,CODECS="avc1.42c01f,mp4a.40.2",RESOLUTION=854x480,CLOSED-CAPTIONS=NONE,FRAME-RATE=25.000
+https://live.uvotv.com/10010/live/hls/balafontv/streams/sessions/d42c125937c14e57af323db9e143e66a/media/playlist-orig.m3u8/fstl=exp=1797294548~acl=%2F10010%2Flive%2Fhls%2Fbalafontv%2F%2A~hmac=d3264736747f896e47caee264b5578d6236033bc728532b3097bf32eb09f9b38/0.m3u8

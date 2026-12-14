@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:6
-#EXT-X-STREAM-INF:BANDWIDTH=428000,CODECS="avc1.64001f,mp4a.40.2",RESOLUTION=1280x720,CLOSED-CAPTIONS=NONE,FRAME-RATE=25.000
-https://live.uvotv.com/hls/live/2120429/qtvgambia/streams/sessions/dd3d56c8f0aa4d058ef7ed578d3ea700/media/playlist-orig.m3u8/fstl=exp=1784891324~acl=%2Fhls%2Flive%2F2120429%2Fqtvgambia%2F%2A~hmac=02f19d9b0e8845c5c7414503d62b992cc09555e551b6dd331b1f5154bf2e2307/0.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=300000,CODECS="avc1.42c01f,mp4a.40.2",RESOLUTION=1280x720,CLOSED-CAPTIONS=NONE,FRAME-RATE=50.000
+https://live.uvotv.com/10010/live/hls/qtvgambia/streams/sessions/bb52729883384b038958277c07db2b4b/media/playlist-orig.m3u8/fstl=exp=1797294569~acl=%2F10010%2Flive%2Fhls%2Fqtvgambia%2F%2A~hmac=0ab348fc94c3ca1b3554668a378336fbe0be56fa4df43e8b03ede4261a370c17/0.m3u8
