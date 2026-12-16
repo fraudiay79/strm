@@ -1,8 +1,8 @@
 #EXTM3U
 #EXT-X-VERSION:6
 #EXT-X-STREAM-INF:BANDWIDTH=2100000,CODECS="avc1.64001f,mp4a.40.2",RESOLUTION=960x540
-https://live-ak.vimeocdn.com/exp=1797418880~acl=%2F8bdd76b8-a9bd-483b-820f-1413ab641122%2F%2A~hmac=4345429858a1b6f5b51dab90c5e5689d81743f4dfe02cf43748243014d4847e2/8bdd76b8-a9bd-483b-820f-1413ab641122/avc/540p/chunklist.m3u8
+https://live-ak.vimeocdn.com/exp=1797455145~acl=%2F84f46ffe-030b-4404-9f42-e621a3d1f6f2%2F%2A~hmac=7d0bb9dcdb245a80f7e8521faf2a33a13a6a7ab9ddd4da281fe1175ba08aa62b/84f46ffe-030b-4404-9f42-e621a3d1f6f2/avc/540p/chunklist.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=970000,CODECS="avc1.64001e,mp4a.40.2",RESOLUTION=640x360
-https://live-ak.vimeocdn.com/exp=1797418880~acl=%2F8bdd76b8-a9bd-483b-820f-1413ab641122%2F%2A~hmac=4345429858a1b6f5b51dab90c5e5689d81743f4dfe02cf43748243014d4847e2/8bdd76b8-a9bd-483b-820f-1413ab641122/avc/360p/chunklist.m3u8
+https://live-ak.vimeocdn.com/exp=1797455145~acl=%2F84f46ffe-030b-4404-9f42-e621a3d1f6f2%2F%2A~hmac=7d0bb9dcdb245a80f7e8521faf2a33a13a6a7ab9ddd4da281fe1175ba08aa62b/84f46ffe-030b-4404-9f42-e621a3d1f6f2/avc/360p/chunklist.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=420000,CODECS="avc1.640015,mp4a.40.5",RESOLUTION=426x240
-https://live-ak.vimeocdn.com/exp=1797418880~acl=%2F8bdd76b8-a9bd-483b-820f-1413ab641122%2F%2A~hmac=4345429858a1b6f5b51dab90c5e5689d81743f4dfe02cf43748243014d4847e2/8bdd76b8-a9bd-483b-820f-1413ab641122/avc/240p/chunklist.m3u8
+https://live-ak.vimeocdn.com/exp=1797455145~acl=%2F84f46ffe-030b-4404-9f42-e621a3d1f6f2%2F%2A~hmac=7d0bb9dcdb245a80f7e8521faf2a33a13a6a7ab9ddd4da281fe1175ba08aa62b/84f46ffe-030b-4404-9f42-e621a3d1f6f2/avc/240p/chunklist.m3u8
