@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:6
-#EXT-X-STREAM-INF:BANDWIDTH=1628000,CODECS="avc1.4d4028,mp4a.40.2",RESOLUTION=1920x1080,CLOSED-CAPTIONS=NONE,FRAME-RATE=25.000
-https://live.uvotv.com/10010/live/hls/bukkede1/streams/sessions/60fb71c332b54f37883857b00d3262d8/media/playlist-orig.m3u8/fstl=exp=1797911435~acl=%2F10010%2Flive%2Fhls%2Fbukkede1%2F%2A~hmac=02cc21937b3cd52db2d7a1adf51939d480aa3a3417ff53cf703f772c0929e82f/0.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1628000,CODECS="avc1.4d401f,mp4a.40.2",RESOLUTION=426x240,CLOSED-CAPTIONS=NONE,FRAME-RATE=25.000
+https://live.uvotv.com/10010/live/hls/bukkede1/streams/sessions/ecfbcb5834b24a13a0f590155b3ce0f5/media/playlist-orig.m3u8/fstl=exp=1797948479~acl=%2F10010%2Flive%2Fhls%2Fbukkede1%2F%2A~hmac=98d5a6fe7f12b605d7c6ee89584bedc47aa01d87d4f107acea1ad21349db45b6/0.m3u8
